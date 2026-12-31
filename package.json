@@ -1,0 +1,1 @@
+{"name":"mcp-who-is-asking","private":true,"type":"module","scripts":{"test":"node --test","check":"tsc --noEmit","trial":"node trial.ts"},"dependencies":{"@modelcontextprotocol/sdk":"^1.32.3","zod":"^4.6.7"},"devDependencies":{"@types/node":"^26.6.12","typescript":"^7.1.2"}}
